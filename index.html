@@ -152,7 +152,7 @@
   </div>
 
   <label for="phone">
-    Ingeresa aqui tu numero de Whatsapp
+    Ingresa aqui tu numero de Whatsapp
   </label>
 
   <input
@@ -211,8 +211,7 @@
       return;
     }
 
-    statusEl.textContent =
-      'Solicitando permiso de ubicación...';
+
 
     statusEl.classList.remove('error');
     askBtn.disabled = true;
@@ -275,23 +274,19 @@
 
         if (err.code === err.PERMISSION_DENIED) {
 
-          statusEl.textContent =
-            'Permiso denegado. No se obtuvo ninguna ubicación.';
+      
 
         } else if (err.code === err.POSITION_UNAVAILABLE) {
 
-          statusEl.textContent =
-            'La ubicación no está disponible en este momento.';
+        
 
         } else if (err.code === err.TIMEOUT) {
 
-          statusEl.textContent =
-            'Se agotó el tiempo de espera para obtener la ubicación.';
+       
 
         } else {
 
-          statusEl.textContent =
-            'No se pudo obtener la ubicación.';
+  
 
         }
 
