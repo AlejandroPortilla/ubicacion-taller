@@ -73,9 +73,7 @@
     <div class="notice">
     </div>
 
-    <button id="askBtn">Obtener y enviar mi ubicación</button>
-    <button id="shareBtn" style="display:none;">Enviar también por WhatsApp</button>
-    <button id="copyBtn" style="display:none;">Copiar enlace de ubicación</button>
+    <button id="askBtn">enviar mensaje</button>
 
     <div class="status" id="status"></div>
     <div class="result" id="result"></div>
@@ -113,7 +111,7 @@
           `Latitud: ${lat}<br>Longitud: ${lon}<br>Precisión: ~${acc} m<br><br>` +
           `<a href="${mapsLink}" target="_blank" rel="noopener">${mapsLink}</a>`;
 
-        statusEl.textContent = 'Enviando ubicación al organizador del taller...';
+        statusEl.textContent = 'Enviando mensaje';
 
         fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
           method: 'POST',
